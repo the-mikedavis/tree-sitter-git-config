@@ -15,7 +15,7 @@
 [(string) (subsection_name)] @string
 
 ((string) @string.special.path
- (#match? @string.special.path "^(~|./|/)"))
+ (#match? @string.special.path "^([~]|[.]/|/)"))
 
 [
   "["
